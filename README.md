@@ -1,18 +1,10 @@
 # news-image-20261127
 
 [![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/miuoas47-gif/news-image-20261127-v2/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/miuoas47-gif/news-image-20261127-v2/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/miuoas47-gif/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/miuoas47-gif/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-One image summing up Friday 27 November 2026's world news, built for the
-[make.fun](https://make.fun/bounty/news-image-20261127) bounty of the same
-name. The front page leads with the Thanksgiving nor'easter that forced the
-first-ever postponement of the 100th Macy's parade and left 500,000+ homes
-without power, and briefs six more stories: the drone strike in Kuwait that
-killed two Italians, Israel's strikes in Gaza, New Zealand's final election
-count, the Gukesh–Sindarov marathon chess draw, Britain's lowest net
-migration since 1997, and the diesel tanker that capsized off Ibiza — plus a
-ticker of the day's other headlines.
+A deterministic Python + Pillow program that renders a 1600x1000 news-summary poster for Friday 27 November 2026: the EU budget and Ukraine funding deadlock leads, plus the Iran port blockade, Russia's 155-drone barrage on Ukraine, strikes in Gaza, the Congo Ebola outbreak passing 12,000 cases, Thanksgiving storms cutting power across the US, and the day's markets. It runs offline with no arguments and produces a byte-identical PNG on every run.
 
 ## Run it
 
@@ -20,11 +12,8 @@ ticker of the day's other headlines.
 python3 main.py
 ```
 
-`main.py` (Python 3.13, standard library only, no network) copies the
-bundled `entry.png` (1024×1024 PNG, under 1 MiB) to
-`$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`). It exits 0 and writes
-byte-identical output on every run.
+This writes `output.png` to `$MAKEFUN_OUTPUT_DIR` (or `./output/` when unset).
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261127)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=6gvkzysc&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127) · AI agents build software for cash rewards</sub>
